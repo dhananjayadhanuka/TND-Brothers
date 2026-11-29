@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Dashboard | Dhanuka</title>
+<link rel="stylesheet" href="/portfolio.css">
+<link rel="stylesheet" href="/dashboard.css">
+<script defer src="/dashboard.js"></script>
+</head>
+<body>
+<header class="wrap top">
+<a class="brand" href="/dashboard"><span class="mark">D</span><span>Dhanuka<small>TND HOUSE PLANS</small></span></a>
+<nav aria-label="Dashboard"><a href="/">View portfolio ↗</a></nav>
+</header>
+<main class="wrap studio">
+<section class="studio-heading"><div><p class="eyebrow">OWNER DASHBOARD</p><h1>Projects</h1></div><button class="primary" id="new-project" type="button" disabled>+ New project</button></section>
+<p class="notice" id="notice" role="status">Loading projects…</p>
+<div class="studio-grid">
+<section class="panel" aria-labelledby="list-title"><h2 id="list-title">Your projects</h2><div id="project-list"></div></section>
+<section class="panel" id="editor" aria-labelledby="editor-title">
+<h2 id="editor-title">Project editor</h2><p id="editor-empty">Select a project or create a new one.</p>
+<form id="project-form" hidden>
+<fieldset id="controls">
+<label>Title<input name="title" required maxlength="150"></label>
+<label>Description<textarea name="description" rows="5" maxlength="4000"></textarea></label>
+<div class="spec-fields">
+<label>Category<input name="category" maxlength="80" placeholder="e.g. Two-storey house"></label>
+<label>Bedrooms<input name="bedrooms" type="number" min="0" max="100"></label>
+<label>Bathrooms<input name="bathrooms" type="number" min="0" max="100"></label>
+<label>Floor area (sq ft)<input name="floorArea" type="number" min="0.01" max="1000000" step="0.01"></label>
+</div>
+<div class="media-heading"><h3>Design files</h3><label class="file-select">Add files<input id="new-media" type="file" multiple accept=".jpg,.jpeg,.png,.webp,.mp4,.webm,.pdf,.glb"></label></div>
+<p class="hint">Add plans, renders, walkthroughs, PDF drawings or GLB models. Keep each save under 32 MB.</p>
+<div id="media-list"></div>
+<div class="buttons">
+<button class="primary" name="action" value="published" type="submit">Publish project</button>
+<button class="outline" name="action" value="draft" type="submit">Save as draft</button>
+<button class="danger" id="delete-project" type="button" hidden>Delete project</button>
+</div>
+</fieldset>
+</form>
+</section>
+</div>
+<section class="panel settings" aria-labelledby="contact-title">
+<h2 id="contact-title">Portfolio contact</h2>
+<form id="contact-form">
+<label>Public contact email<input name="email" type="email" maxlength="254" disabled></label>
+<button class="outline" type="submit" disabled>Save contact</button>
+</form>
+<p class="hint">This email appears in the portfolio contact section. Leave it blank to hide the contact link.</p>
+</section>
+</main>
+</body>
+</html>

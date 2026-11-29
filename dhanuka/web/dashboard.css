@@ -1,0 +1,31 @@
+.studio { padding-block:42px 64px; }
+.studio-heading { display:flex; align-items:end; justify-content:space-between; gap:12px; margin-bottom:14px; }
+.studio-heading h1 { margin-top:8px; }
+.studio-grid { display:grid; grid-template-columns:minmax(215px,.7fr) minmax(0,1.6fr); gap:20px; align-items:start; }
+.panel { border:1px solid var(--line); padding:clamp(16px,3vw,32px); background:var(--surface); }
+.panel h2 { font-size:clamp(1.5rem,3vw,2.5rem); margin-bottom:16px; }
+.notice { min-height:24px; color:var(--accent); }
+.notice[data-error=true] { color:#ffb0a2; }
+#project-list { display:grid; gap:8px; }
+.project-entry { padding:12px; text-align:left; width:100%; background:var(--ink); border:1px solid var(--line); color:var(--text); overflow-wrap:anywhere; }
+.project-entry span { display:block; color:var(--soft); font-size:.8rem; margin-top:4px; }
+.project-entry:hover,.project-entry[aria-pressed=true] { border-color:var(--accent); }
+fieldset { min-width:0; margin:0; padding:0; border:0; }
+label { display:grid; gap:7px; margin-bottom:14px; font-size:.88rem; }
+input,select,textarea { color:var(--text); background:var(--ink); border:1px solid var(--line); padding:9px 10px; width:100%; min-width:0; font:inherit; }
+textarea { resize:vertical; }
+.spec-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 12px; }
+.media-heading,.buttons { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; }
+.buttons { justify-content:flex-start; margin-top:20px; }
+.outline,.danger { color:var(--text); background:transparent; }
+.danger { border:1px solid #9b5147; padding:12px 17px; color:#ffb0a2; }
+.hint,#editor-empty { color:var(--soft); font-size:.88rem; line-height:1.55; }
+.file-select { margin:0; max-width:250px; }
+.media-row { padding:12px; margin-block:10px; border:1px solid var(--line); overflow-wrap:anywhere; }
+.media-row button { color:var(--text); background:transparent; border:1px solid var(--line); padding:6px 10px; }
+.media-row a { color:var(--accent); text-decoration:underline; }
+.settings { margin-top:20px; }
+.settings form { display:flex; align-items:end; flex-wrap:wrap; gap:10px; }
+.settings label { margin:0; width:min(100%,400px); }
+button:disabled { opacity:.55; cursor:wait; }
+@media(max-width:680px) { .studio-grid { grid-template-columns:1fr; } .studio-heading { align-items:start; } }
