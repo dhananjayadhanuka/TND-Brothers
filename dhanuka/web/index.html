@@ -9,24 +9,33 @@
 
 <script defer src="portfolio.js"></script>
 </head>
-<body>
+<body class="portfolio-page" id="top">
 <header class="wrap top">
 <a class="brand" href="./"><span class="mark">D</span><span>Dhanuka<small>TND HOUSE PLANS</small></span></a>
-<nav aria-label="Main"><a href="#portfolio">Portfolio</a><a href="#about">About</a><a id="contact-nav" href="#contact" hidden>Contact</a><a class="outline" href="#portfolio">Explore work <span aria-hidden="true">↗</span></a></nav>
+<nav aria-label="Main"><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#about">About</a><a id="contact-nav" href="#contact" hidden>Contact</a><a class="outline" href="#portfolio">Explore work</a></nav>
 </header>
 <main class="wrap">
 <section class="hero" aria-labelledby="headline">
 <div class="hero-copy">
 <p class="eyebrow">DHANUKA · RESIDENTIAL DESIGN</p>
-<h1 id="headline">From floor plan<br>to <em>finished vision.</em></h1>
-<p class="intro">Explore house plans, 3D renders and walkthroughs by Dhanuka.</p>
-<a class="primary" href="#portfolio">Browse the portfolio <span aria-hidden="true">↓</span></a>
+<h1 id="headline">House plans for<br><em>the way you live.</em></h1>
+<p class="intro">Explore Dhanuka’s 2D floor plans, 3D renders and walkthroughs. See how a home is laid out and how it could look before it’s built.</p>
+<a class="primary" href="#portfolio">Browse house designs</a>
 </div>
 <figure><img src="media/concept.jpg" alt="Contemporary tropical home with timber screens and warm interior lighting" fetchpriority="high"><figcaption>Illustrative house concept</figcaption></figure>
 </section>
+<section id="services" class="services" aria-labelledby="services-title">
+<p class="eyebrow">DESIGN SERVICES</p>
+<h2 id="services-title">From drawing to walkthrough</h2>
+<div class="service-grid">
+<article><h3>2D floor plans</h3><p>See the arrangement of rooms, entrances and circulation on each floor.</p></article>
+<article><h3>3D renders</h3><p>Explore the exterior form, materials and finishes from different views.</p></article>
+<article><h3>Walkthrough videos</h3><p>Follow a route through the design to see how spaces connect.</p></article>
+</div>
+</section>
 <section id="portfolio" class="portfolio" aria-labelledby="projects-title">
 <p class="eyebrow">PORTFOLIO</p>
-<div class="section-heading"><h2 id="projects-title">House designs</h2>
+<div class="section-heading"><h2 id="projects-title">Explore the project gallery</h2>
 <div id="filters" class="filters" aria-label="Filter projects">
 <button type="button" data-filter="all" aria-pressed="true">All work</button>
 <button type="button" data-filter="plan" aria-pressed="false">2D plans</button>
@@ -43,10 +52,12 @@
 </section>
 <section id="contact" class="about" hidden aria-labelledby="contact-title">
 <p class="eyebrow">CONTACT</p><h2 id="contact-title">Contact Dhanuka</h2>
-<p><a class="primary" id="contact-email">Email Dhanuka ↗</a></p>
+<p><a class="primary" id="contact-email">Email Dhanuka</a></p>
 </section>
 </main>
-<footer class="wrap footer"><span>Dhanuka · TND House Plans</span><a href="#">Back to top ↑</a></footer>
+<footer class="site-footer">
+<div class="wrap footer"><span>Dhanuka · TND House Plans</span><a href="#top">Back to top</a></div>
+</footer>
 <dialog id="viewer" aria-labelledby="viewer-title"><form method="dialog"><button type="submit" aria-label="Close project">×</button></form><h2 id="viewer-title"></h2><p id="viewer-description"></p><dl id="viewer-specs"></dl><div id="viewer-media"></div></dialog>
 </body>
 </html>
